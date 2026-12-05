@@ -372,6 +372,13 @@ function loadBlogPosts() {
   // Example blog post metadata
   const blogPosts = [
     {
+      id: 10,
+      title: "Paranoia about password managers",
+      date: "2026-12-05",
+      category: "Tech",
+      filename: "paranoid-password-manager.md"
+    },
+    {
       id: 9,
       title: "Not every alert needs an agent",
       date: "2026-11-23",
