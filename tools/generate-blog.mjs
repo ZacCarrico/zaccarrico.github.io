@@ -135,7 +135,7 @@ function renderPostPage(post, html, description) {
     .markdown-content h3 { font-size: 1.4rem; }
     .markdown-content h4 { font-size: 1.2rem; }
     .markdown-content p { margin-bottom: 1.2rem; }
-    .markdown-content ul, .markdown-content ol { margin-left: 2rem; padding-left: 1rem; font-size: 1.3rem; }
+    .markdown-content ul, .markdown-content ol { margin-left: 2rem; padding-left: 1rem; }
     .markdown-content ul { list-style-type: disc; list-style-position: outside; }
     .markdown-content ol { list-style-type: decimal; list-style-position: outside; }
     .markdown-content li { display: list-item; margin-bottom: 0.5rem; }
